@@ -1,0 +1,13 @@
+Category | Item | Monthly | Yearly | Notes
+Cloud | AWS EC2/EKS | $3000 | $36000 | V1 scale
+Cloud | RDS Postgres | $500 | $6000 |
+Cloud | S3 storage | $1000 | $12000 | 100TB
+Cloud | CloudFront | $2000 | $24000 | Egress heavy
+Cloud | Kafka MSK | $800 | $9600 |
+Third-party | FCM | $0 | $0 | Free
+Third-party | SendGrid | $50 | $600 |
+Third-party | Sentry | $100 | $1200 |
+Third-party | AI moderation API | $500 | $6000 |
+People | 10 team members | $50000 | $600000 | India rates
+Tools | Figma, GitHub, Slack | $200 | $2400 |
+TOTAL | | | ~$700K | Year 1
