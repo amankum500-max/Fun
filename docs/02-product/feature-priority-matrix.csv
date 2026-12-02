@@ -1,0 +1,7 @@
+feature_id,feature_name,persona,impact_1_to_10,effort_1_to_10,priority_tier
+F-01,OTP Login and Profile Setup,All,9,3,P0-MVP
+F-02,Short Video Upload and Transcode,Creator,10,6,P0-MVP
+F-03,Vertical Feed and Engagement,Viewer,10,5,P0-MVP
+F-04,Search and Follow Graph,Viewer,8,4,P0-MVP
+F-05,Report Block and AI Moderation,All,9,5,P0-MVP
+F-06,Creator Analytics Dashboard,Creator,7,5,P1-V1
